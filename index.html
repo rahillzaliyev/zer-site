@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+ <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ZER • Secure Access</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="auth-wrapper">
+    <section class="card">
+      <div class="brand">
+        <!-- Logo istəyirsənsə, aşağıdakı şərhi silib <img> əlavə edə bilərsən -->
+        <!-- <img src="logo.png" alt="Mera loqosu" /> -->
+        <h1 class="title">Hesaba Giriş</h1>
+        <p class="subtitle">Xoş gəlmisən! Zəhmət olmasa məlumatlarını daxil et.</p>
+      </div>
+
+      <form class="form" action="#" method="post" novalidate>
+        <div class="field">
+          <label for="email">E-poçt və ya istifadəçi adı</label>
+          <input id="email" name="email" type="text" placeholder="misal: rahil@example.com" required />
+        </div>
+
+        <div class="field">
+          <label for="password">Şifrə</label>
+          <input id="password" name="password" type="password" placeholder="••••••••" required minlength="6" />
+        </div>
+
+        <div class="row between">
+          <label class="checkbox">
+            <input type="checkbox" name="remember" />
+            <span>Məni xatırla</span>
+          </label>
+
+          <a class="link" href="#" aria-label="Şifrəni unutmusansa bura kliklə">Şifrəni unutdun?</a>
+        </div>
+
+        <button class="btn" type="submit">Daxil ol</button>
+      </form>
+
+      <p class="footer-text">
+        Hesabın yoxdur? <a class="link" href="#">Qeydiyyatdan keç</a>
+      </p>
+    </section>
+  </main>
+</body>
+</html>
